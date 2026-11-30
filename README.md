@@ -38,6 +38,7 @@ Lecții, cerințe și rezolvări pe zile, plus cheatsheet-uri pentru test. Totul
 | Seminar | Folder | Subiect | Status |
 |---|---|---|---|
 | 7 | [seminar-07-json-retea](seminar-07-json-retea/) | Date din rețea (HTTPS) + parsare JSON, Thread + Handler | ✅ partea 1 · ⏳ partea 2 |
+| 9 | [seminar-09-room-baze-de-date](seminar-09-room-baze-de-date/) | Baze de date locale cu Room (Entity, DAO, Database), SQL | 🔄 |
 
 ---
 
