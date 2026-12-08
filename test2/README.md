@@ -20,7 +20,7 @@ Cerințele de la test sunt **independente**: poți lua punctaj pe JSON chiar dac
 ## Plan
 | Zi | Ce | Status |
 |---|---|---|
-| Mar 8 | [Încălzire JSON](ziua-01-incalzire-json/), din memorie | 🔄 |
+| Mar 8 | [Încălzire JSON](ziua-01-incalzire-json/), din memorie | ✅ |
 | Mie 9 | Room complet: INSERT / SELECT / UPDATE / DELETE, cu și fără parametri | ⏳ |
 | Joi 10 | Seminar 11: fișiere txt + SharedPreferences | ⏳ |
 | Vin 11 | Exercițiu combinat, cu cerințe independente (stil test) | ⏳ |
