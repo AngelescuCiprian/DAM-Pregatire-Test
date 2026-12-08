@@ -1,0 +1,28 @@
+# Pregătire Test 2 (luni, 14 decembrie)
+
+## Lista profesorului (doar asta intră)
+- loguri și toast-uri
+- componente vizuale: butoane, TextView, EditText, Spinner, CheckBox (**fără meniuri**)
+- preluare date de la tastatură și afișare vizuală
+- operații cu liste de obiecte (afișare, populare, sortare, filtrare, adăugare, ștergere, update)
+- Logcat și debugger
+- intent explicit, `launcher.launch()` vs `startActivity()`
+- AlertDialog, click / long click
+- ListView (view + click / long click), **adaptor generic**
+- crearea unei activități
+- **creare (pe jsonkeeper) și parsare JSON**
+- **SELECT, UPDATE, DELETE, INSERT (cu / fără parametri) cu Room**
+- **scriere și citire în / din fișiere txt**
+- **SharedPreferences**
+
+Cerințele de la test sunt **independente**: poți lua punctaj pe JSON chiar dacă nu-ți iese partea de DB, și invers.
+
+## Plan
+| Zi | Ce | Status |
+|---|---|---|
+| Mar 8 | [Încălzire JSON](ziua-01-incalzire-json/), din memorie | 🔄 |
+| Mie 9 | Room complet: INSERT / SELECT / UPDATE / DELETE, cu și fără parametri | ⏳ |
+| Joi 10 | Seminar 11: fișiere txt + SharedPreferences | ⏳ |
+| Vin 11 | Exercițiu combinat, cu cerințe independente (stil test) | ⏳ |
+| Sâm 12 | Simulare Test 2, cu cronometru, + corectare | ⏳ |
+| Dum 13 | Recapitulare ușoară din cheatsheet | ⏳ |

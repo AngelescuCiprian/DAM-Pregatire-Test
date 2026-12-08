@@ -33,6 +33,10 @@ Lecții, cerințe și rezolvări pe zile, plus cheatsheet-uri pentru test. Totul
 
 ---
 
+## 🎯 Test 2 (luni, 14 decembrie)
+
+Plan, lista profesorului și exerciții: [test2/](test2/)
+
 ## După Test 1: seminariile noi
 
 | Seminar | Folder | Subiect | Status |
