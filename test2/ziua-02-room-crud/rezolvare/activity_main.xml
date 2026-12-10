@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/etDenumire"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Denumire"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/etPret"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Preț"
+        android:inputType="numberDecimal" />
+
+    <EditText
+        android:id="@+id/etStoc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Stoc"
+        android:inputType="number" />
+
+    <Spinner
+        android:id="@+id/spCategorie"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:entries="@array/categorii" />
+
+    <Button
+        android:id="@+id/btnAdauga"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Adaugă" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnFiltreaza"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Doar categoria" />
+
+        <Button
+            android:id="@+id/btnToate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Toate" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnReducere"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="−10% la toate" />
+
+        <Button
+            android:id="@+id/btnStergeIeftine"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Șterge &lt; 10 lei" />
+    </LinearLayout>
+
+    <ListView
+        android:id="@+id/lvProduse"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>

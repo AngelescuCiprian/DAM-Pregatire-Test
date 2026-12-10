@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ProduseDB</string>
+    <string-array name="categorii">
+        <item>Alimente</item>
+        <item>Electronice</item>
+        <item>Haine</item>
+    </string-array>
+</resources>

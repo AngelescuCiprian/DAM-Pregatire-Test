@@ -21,7 +21,7 @@ Cerințele de la test sunt **independente**: poți lua punctaj pe JSON chiar dac
 | Zi | Ce | Status |
 |---|---|---|
 | Mar 8 | [Încălzire JSON](ziua-01-incalzire-json/), din memorie | ✅ |
-| Joi 10 | [Room complet](ziua-02-room-crud/): INSERT / SELECT / UPDATE / DELETE, cu și fără parametri | 🔄 |
+| Joi 10 | [Room complet](ziua-02-room-crud/): INSERT / SELECT / UPDATE / DELETE, cu și fără parametri · [**TUTORIAL**](ziua-02-room-crud/TUTORIAL.md) | 🔄 refacere vineri |
 | Vin 11 | Seminar 11: fișiere txt + SharedPreferences | ⏳ |
 | Sâm 12 | Exercițiu combinat, cu cerințe independente (stil test) | ⏳ |
 | Dum 13 | Simulare Test 2, cu cronometru, + corectare | ⏳ |
