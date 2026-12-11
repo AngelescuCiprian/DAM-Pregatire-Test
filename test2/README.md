@@ -22,6 +22,11 @@ Cerințele de la test sunt **independente**: poți lua punctaj pe JSON chiar dac
 |---|---|---|
 | Mar 8 | [Încălzire JSON](ziua-01-incalzire-json/), din memorie | ✅ |
 | Joi 10 | [Room complet](ziua-02-room-crud/): INSERT / SELECT / UPDATE / DELETE, cu și fără parametri · [**TUTORIAL**](ziua-02-room-crud/TUTORIAL.md) | ✅ |
-| Vin 11 | Refacere ProduseDB ✅ · [„Scuturare” JSON + Room](ziua-03-json-room-scuturare/) (cu checklist de setup) | 🔄 |
+| Vin 11 | Refacere ProduseDB ✅ · [„Scuturare” JSON + Room](ziua-03-json-room-scuturare/) (cu checklist de setup) | ✅ |
 | Sâm 12 | Seminar 11: fișiere txt + SharedPreferences | ⏳ |
 | Dum 13 | Simulare Test 2, cu cronometru, + corectare | ⏳ |
+
+## ⚠️ Cele 3 reflexe pentru luni (greșelile care s-au repetat)
+1. **Thread de rețea = `try { ... } catch (Exception e) { runOnUiThread(Toast eroare) }`.** Ai uitat-o de 3 ori.
+2. **`AlertDialog` → `androidx.appcompat.app.AlertDialog`**, nu `android.app`. Tot de 3 ori.
+3. **DB: nu adaugi manual în listă.** `insert` → `afiseaza(dao.getAll())`. Datele de test nu le inserezi în `onCreate` la fiecare pornire.
