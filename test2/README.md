@@ -24,7 +24,7 @@ Cerințele de la test sunt **independente**: poți lua punctaj pe JSON chiar dac
 | Joi 10 | [Room complet](ziua-02-room-crud/): INSERT / SELECT / UPDATE / DELETE, cu și fără parametri · [**TUTORIAL**](ziua-02-room-crud/TUTORIAL.md) | ✅ |
 | Vin 11 | Refacere ProduseDB ✅ · [„Scuturare” JSON + Room](ziua-03-json-room-scuturare/) (cu checklist de setup) | ✅ |
 | Vin 11 (seara) | [Test scurt ConcerteApp](ziua-03b-test-scurt-concerte/): JSON + Room, cerințe independente (~8.5/10) | ✅ |
-| Sâm 12 | Seminar 11: fișiere txt + SharedPreferences | ⏳ |
+| Sâm 12 | Seminar 11: [fișiere txt](ziua-04-fisiere-txt/) + SharedPreferences | 🔄 |
 | Dum 13 | Simulare Test 2, cu cronometru, + corectare | ⏳ |
 
 ## ⚠️ Cele 3 reflexe pentru luni (greșelile care s-au repetat)
