@@ -25,7 +25,7 @@ Cerințele de la test sunt **independente**: poți lua punctaj pe JSON chiar dac
 | Vin 11 | Refacere ProduseDB ✅ · [„Scuturare” JSON + Room](ziua-03-json-room-scuturare/) (cu checklist de setup) | ✅ |
 | Vin 11 (seara) | [Test scurt ConcerteApp](ziua-03b-test-scurt-concerte/): JSON + Room, cerințe independente (~8.5/10) | ✅ |
 | Sâm 12 | Seminar 11: [fișiere txt](ziua-04-fisiere-txt/) ✅ + [SharedPreferences](ziua-05-sharedpreferences/) ✅ | ✅ |
-| Dum 13 | Simulare Test 2, cu cronometru, + corectare | ⏳ |
+| Dum 13 | [Simulare Test 2: FarmacieApp](simulare-test2-farmacie/), 100 min, + corectare | 🔄 |
 
 ## ⚠️ Cele 3 reflexe pentru luni (greșelile care s-au repetat)
 1. **Thread de rețea = `try { ... } catch (Exception e) { runOnUiThread(Toast eroare) }`.** Ai uitat-o de 3 ori.
