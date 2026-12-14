@@ -25,6 +25,7 @@ Cerințele de la test sunt **independente**: poți lua punctaj pe JSON chiar dac
 | Vin 11 | Refacere ProduseDB ✅ · [„Scuturare” JSON + Room](ziua-03-json-room-scuturare/) (cu checklist de setup) | ✅ |
 | Vin 11 (seara) | [Test scurt ConcerteApp](ziua-03b-test-scurt-concerte/): JSON + Room, cerințe independente (~8.5/10) | ✅ |
 | Sâm 12 | Seminar 11: [fișiere txt](ziua-04-fisiere-txt/) ✅ + [SharedPreferences](ziua-05-sharedpreferences/) ✅ | ✅ |
+| Lun 14 (dimineața) | [Subiect fulger CafeneaApp](fulger-cafenea/), 35 min | 🔄 |
 | Dum 13 | [Simulare Test 2: FarmacieApp](simulare-test2-farmacie/), 100 min, + corectare (~7/10) | ✅ |
 
 ## ⚠️ Cele 3 reflexe pentru luni (greșelile care s-au repetat)
